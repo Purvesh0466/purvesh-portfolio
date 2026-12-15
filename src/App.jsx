@@ -248,8 +248,8 @@ function App() {
   </p>
 
   <a
-    href="/Purvesh-Resume.pdf"
-    download="Purvesh-Resume.pdf"
+    href="/Purvesh-Shinde-Resume-Portfolio.pdf"
+    download="Purvesh-Shinde-Resume-Portfolio.pdf"
     className="inline-block bg-blue-600 px-8 py-3 rounded-lg hover:bg-blue-700"
   >
     Download Resume

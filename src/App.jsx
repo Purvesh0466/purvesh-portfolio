@@ -164,9 +164,13 @@ function App() {
               View Projects
             </a>
 
-            <a href="/Purvesh-Resume.pdf" download
-              className="border border-gray-600 px-7 py-3 rounded-lg flex items-center gap-2 hover:border-blue-500 transition">
-              <Download size={18} /> Resume
+           <a
+             href="/Purvesh-Shinde-Resume-Portfolio.pdf"
+              download="Purvesh-Shinde-Resume-Portfolio.pdf"
+              className="border border-gray-600 px-7 py-3 rounded-lg font-semibold hover:bg-gray-800 transition inline-flex items-center gap-2"
+          >
+            <Download size={18} />
+                         Resume
             </a>
           </div>
 
@@ -385,3 +389,4 @@ function App() {
 }
 
 export default App;
+
